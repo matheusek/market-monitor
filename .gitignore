@@ -1,0 +1,17 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+__pycache__/
+*.py[cod]
+*.so
+
+.DS_Store
+
+data/*
+!data/.gitkeep
+
+configs/*
+!configs/.gitkeep
+
+jobs/*
+!jobs/.gitkeep

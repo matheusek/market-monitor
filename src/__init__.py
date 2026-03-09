@@ -1,0 +1,1 @@
+"""Market Monitor source package."""
